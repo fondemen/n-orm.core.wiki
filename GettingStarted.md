@@ -179,10 +179,10 @@ static-accessor=getStore
 
 # How many stores ? #
 
-Of course, different [persisting](https://fondemen.github.io/n-orm.core/storage/apidocs/index.html?com/googlecode/n_orm/Persisting.html) classes can have a given store. You can put them all together in the same package, or in different sub-packages of the same package, or in completely different packages. This means that you might need to set more than one `store.properties` files. Anyway, the targeted store will be the same provided you supply the same values in all those files (e.g. `1` of `host`).
+Of course, different [persisting](https://fondemen.github.io/n-orm.core/storage/apidocs/index.html?com/googlecode/n_orm/Persisting.html) classes can have a given store. You can put them all together in the same package, or in different sub-packages of the same package, or in completely different packages. This means that you might need to set more than one `store.properties` files. Anyway, the targeted store will be the same provided you supply the same values in all those files (e.g. `1` or `host`).
 
 To help you manage stores, another mean is to reference a `store.properties` within a `store.properties` using the `as-for-package` property. As an example, if you want classes of package `a.c` to have the same store as for classes of package `a.b`, just state the following in `a/c/store.properties`:
 ```
 as-for-package=a.b
 ```
-Any other property within this file will be merely ignored.
+Any other property within such file will be merely ignored.
