@@ -172,7 +172,7 @@ Check the <a href='https://fondemen.github.io/n-orm.hbase/hbase/apidocs/com/goog
 <tr><td><a href='https://fondemen.github.io/n-orm.mongo/mongoDB/apidocs/com/googlecode/n_orm/mongo/MongoStore.html'>Mongo</a> - see <a href='https://github.com/fondemen/n-orm.mongo'>Mongo driver</a></td><td>Driver for Mongo.</td><td><pre><code>class=com.googlecode.n_orm.mongo.MongoStore
 host=</code><i>server host (e.g. localhost)</i><code>
 port=</code><i>server port (e.g.  27017)</i><code>
-db=</code><i>database name</i></pre></td></tr><tr><td><a href='https://fondemen.github.io/n-orm/redis/apidocs/com/googlecode/n_orm/redis/RedisStore.html'>Redis</a> - see <a href='github.com/fondemen/n-orm.redis'>Redis driver</a></td><td>Based upon <a href='https://github.com/xetorthio/jedis'>Jedis</a> 2. Only for Redis standalone (Redis cluster is not expected to work).</td><td><pre><code>class=com.googlecode.n_orm.redis.RedisStore
+db=</code><i>database name</i></pre></td></tr><tr><td><a href='https://fondemen.github.io/n-orm.redis/redis/apidocs/index.html?com/googlecode/n_orm/redis/RedisStore.html'>Redis</a> - see <a href='https://github.com/fondemen/n-orm.redis'>Redis driver</a></td><td>Based upon <a href='https://github.com/xetorthio/jedis'>Jedis</a> 2. Only for Redis standalone (Redis cluster is not expected to work).</td><td><pre><code>class=com.googlecode.n_orm.redis.RedisStore
 static-accessor=getStore
 1=</code><i>server host (e.g. localhost)</i><code>
 2=</code><i>server port (e.g.  6379)</i></pre></td></tr></table>
