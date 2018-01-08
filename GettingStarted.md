@@ -9,10 +9,11 @@ You need to have installed:
 # Sample Project #
 
 A standalone configured project [is available](https://github.com/fondemen/n-orm.sample).
+Check different branches for the different possible data stores (mongo, hbase-1, redis).
 
-Once you have it, just unzip, cd into the main folder and run `mvn test` to see it at work. The first time, it may take a while as many different libraries are to be downloaded.
+Once you have it, cd into the main folder and run `mvn test` to see it at work. The first time, it may take a while as many different libraries are to be downloaded.
 
-Otherwise, you can open it as an [Eclipse](http://www.eclipse.org/) project with the [m2eclipse](http://m2eclipse.sonatype.org/) and [AspectJ](http://www.eclipse.org/ajdt/) plugins enabled. In case you miss those plugins, you may find them in the Eclipse market: use menu Help / Eclipse marketplace ; you can search for "maven integration for eclipse" to get m2eclipse installed, and "AspectJ" to get the AJDT installed. Now, checkout the [sample project](https://github.com/fondemen/n-orm.sample). For obscure reasons, once imported, you may need to clean the project by invoking menu Project/clean. Once the project is OK, you can run the tests in src/test/java by right-clicking on the latter folder, and invoking menu Run as / JUnit test.
+Otherwise, you can open it as an [Eclipse](http://www.eclipse.org/) project with the [m2eclipse](http://m2eclipse.sonatype.org/) and [AspectJ](http://www.eclipse.org/ajdt/) plugins enabled. In case you miss those plugins, you may find them in the Eclipse market: use menu Help / Eclipse marketplace ; you can search for "maven integration for eclipse" to get m2eclipse installed, and "AspectJ" to get the AJDT installed. Now, checkout the [sample project](https://github.com/fondemen/n-orm.sample) from the desired branch. For obscure reasons, once imported, you may need to clean the project by invoking menu Project/clean. Once the project is OK, you can run the tests in src/test/java by right-clicking on the latter folder, and invoking menu Run as / JUnit test.
 
 # Compiling from sources #
 
@@ -69,7 +70,7 @@ Jar is then available under `hbase/target/hbase-hbase-//HBASE-version//-n-orm-//
 
 # Using n-orm with maven #
 
-No project archetype is developed so far. The easiest is to inspire yourself from the different POMs for the sample project: for [HBase](https://github.com/fondemen/n-orm.sample/blob/master/pom.xml), [Mongo](https://github.com/fondemen/n-orm.sample/blob/master/example-mongo-pom.xml), and [Redis](https://github.com/fondemen/n-orm.sample/blob/master/example-redis-pom.xml).
+No project archetype is developed so far. The easiest is to inspire yourself from the different POMs for the sample project: for [HBase](https://github.com/fondemen/n-orm.sample/blob/hbase-1/pom.xml), [Mongo](https://github.com/fondemen/n-orm.sample/blob/mongo/pom.xml), and [Redis](https://github.com/fondemen/n-orm.sample/blob/redis/pom.xml).
 
 To use n-orm in your maven project, just add the following lines in your pom.xml file:
 
